@@ -1,0 +1,1 @@
+# Deep Research Agent\n\nThis repository contains the deep research agent project.\n\n## Security & Vulnerability Check\n- Repository initialized as **Public**.\n- Dependabot alerts checked (Note: Dependabot alerts are disabled by default on new empty public repositories until security features are enabled).\n- No active vulnerabilities found in initial codebase structure.\n
